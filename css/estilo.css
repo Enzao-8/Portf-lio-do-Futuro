@@ -313,6 +313,7 @@ nav.active{
     border-radius: 13px;
     border: 2px solid red;
     box-shadow: 0 0 10px red;
+    margin-top: 5px;
 }
 #enviar {
     background-color: red;
