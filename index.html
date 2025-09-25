@@ -1,0 +1,95 @@
+!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio Enzo</title>
+    <meta name="description" content="Esse é um site para um portifólio do futuro">
+    <meta name="keywords" content="Aluno, escola, html, css">
+    <meta name="author" content="Enzo">
+    <link rel="stylesheet" href="./css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Enzo</a>
+        <input type="checkbox" id="menu-toggle"
+        class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#biografia">Biografia</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#formacao">Formação e Serviços</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        </header>
+        <section class="home">
+            <div class="home-img">
+                <img src="./img/Image.jpg" alt="Estudante de TI">
+            </div>
+            <div class="img-senac">
+                <a href="https://www.sp.senac.br/" target="_blank">
+                <img src="./img/Senac_logo.svg.png" alt="Senac">
+                </a>
+            </div>
+            <div class="home-content">
+            
+                <h1><i>Eu sou o</i> <span><i>Enzo</i></span></h1>
+                 <p class="texto-neon">Aluno de curso técnico de informática no Senac Aclimação. Quero ser programador</p>
+            
+            <div class="social-icons">
+            <a href="https://www.facebook.com/share/1G6b17xaCf/?mibextid=wwXIfr" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://github.com/Enzao-8" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://x.com/enzohortencio?s=21&t=jeh2uTMzHcHVqvGWs1ewNg" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.instagram.com/enzo.hortencio?igsh=OGFjMTR0aWtoOGtq&utm_source=qr" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+                <a href="#contato" class="btn">Me contrate</a>
+            </div>
+           
+        </section>
+        <section id="biografia" class="blocos">
+            <h3>Biografia</h3>
+            <p>Meu nome é <span style="color: red;" id="nome"> <i>Enzo</i></span>, tenho 17 anos, desejo atuar na área de ti, quero ingressar na faculdade de Ciências da Computação, gostaria de aprender algumas linguagens de programação, como Java Script e Python.      </p>
+        </section>
+        <section id="habilidades" class="blocos">
+            <h3>Habilidades</h3>
+            <p>Trabalho em equipe, proatividade e comunicação    </p>
+        </section>
+        <section id="formacao" class="blocos">
+            <h3>Formação e Serviços</h3>
+            <p>Vou concluir um curso técnico de informática no Senac Aclimação neste ano. Quero ajudar em qualquer desenvolvimento de projetos que forem ajudar a empresa, segue o link para os meus projetos:  <p> <a href="https://github.com/Enzao-8" target="_blank" class="text-neon"> https://github.com/Enzao-8</a></p>   </p>
+        </section>
+        <section id="experiencia" class="blocos">
+            <h3>Experiência</h3>
+            <p>Uso o Visual code Studio para criar portifólios, já usei o Cisco Packet Tracer para configurar redes, sei utilizar o Pacote Office      </p>
+        </section>
+        <section id="contato" class="blocos">
+            <h3>Contato</h3>
+            <p>Celular: 55+(11) 99356-6888    </p>
+            <p>Email: enzo.lhortencio@senacsp.edu.br</p>
+            <form action="https://formsubmit.co/enzo.lhortencio@senacsp.edu.br" method="POST" >
+            <label for="nome" class="titulos">Nome:</label>
+            <input type="text" id="nome" name="Nome" placeholder="Digite seu nome" required>
+            <br><br>
+            <label for="email" class="titulos">Email:</label>
+            <input type="text" id="email" name="Email" placeholder="Digite seu email" required>
+            <br><br>
+            <label for="telefone" class="titulos">Telefone:</label>
+            <input type="text" id="telefone" name="Telefone" placeholder="Digite seu telefone">
+            <br><br>
+            <h2>Mensagem</h2>
+            <textarea name="mensagem" style="resize: none;" rows="20" cols="40" id="mensagem" required></textarea>
+            <br><br>
+             <input type="submit" value="Enviar" id="enviar">
+             <input type="hidden" name="_next" value="http://127.0.0.1:5500/">
+             <input type="hidden" name="_captcha" value="false">
+             </form>
+        </section>
+</body> 
+</html>
